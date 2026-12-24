@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="top-bar">
+            <div class="mode-switch">
+                <button id="degBtn" class="mode-btn active">DEG</button>
+                <button id="radBtn" class="mode-btn">RAD</button>
+            </div>
+            <button id="historyToggle" class="history-toggle" title="History">🕘</button>
+        </div>
+
+        <div class="display">
+            <div id="expression" class="expression"></div>
+            <div id="result" class="result">0</div>
+        </div>
+
+        <div class="history-panel" id="historyPanel">
+            <h3>History</h3>
+            <ul id="historyList"></ul>
+            <button id="clearHistory" class="clear-history">Clear history</button>
+        </div>
+
+        <div class="buttons scientific">
+            <button class="btn fn" data-action="sin">sin</button>
+            <button class="btn fn" data-action="cos">cos</button>
+            <button class="btn fn" data-action="tan">tan</button>
+            <button class="btn fn" data-action="ln">ln</button>
+            <button class="btn fn" data-action="log">log</button>
+
+            <button class="btn fn" data-action="asin">sin⁻¹</button>
+            <button class="btn fn" data-action="acos">cos⁻¹</button>
+            <button class="btn fn" data-action="atan">tan⁻¹</button>
+            <button class="btn fn" data-action="sinh">sinh</button>
+            <button class="btn fn" data-action="cosh">cosh</button>
+
+            <button class="btn fn" data-action="tanh">tanh</button>
+            <button class="btn fn" data-action="sqrt">√</button>
+            <button class="btn fn" data-action="sqr">x²</button>
+            <button class="btn fn" data-action="pow">xʸ</button>
+            <button class="btn fn" data-action="inv">1/x</button>
+
+            <button class="btn fn" data-action="pi">π</button>
+            <button class="btn fn" data-action="e">e</button>
+            <button class="btn fn" data-action="fact">n!</button>
+            <button class="btn fn" data-action="exp">eˣ</button>
+            <button class="btn fn" data-action="abs">|x|</button>
+
+            <button class="btn fn" data-action="percent">%</button>
+            <button class="btn fn" data-action="neg">±</button>
+            <button class="btn fn" data-action="open">(</button>
+            <button class="btn fn" data-action="close">)</button>
+            <button class="btn fn" data-action="clear">C</button>
+        </div>
+
+        <div class="buttons main">
+            <button class="btn num" data-num="7">7</button>
+            <button class="btn num" data-num="8">8</button>
+            <button class="btn num" data-num="9">9</button>
+            <button class="btn op" data-op="/">÷</button>
+            <button class="btn op" data-op="*">×</button>
+
+            <button class="btn num" data-num="4">4</button>
+            <button class="btn num" data-num="5">5</button>
+            <button class="btn num" data-num="6">6</button>
+            <button class="btn op" data-op="-">−</button>
+            <button class="btn op" data-op="+">+</button>
+
+            <button class="btn num" data-num="1">1</button>
+            <button class="btn num" data-num="2">2</button>
+            <button class="btn num" data-num="3">3</button>
+            <button class="btn op" data-op=".">.</button>
+            <button class="btn eq" data-action="equals">=</button>
+
+            <button class="btn num zero" data-num="0">0</button>
+            <button class="btn fn" data-action="backspace">⌫</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
